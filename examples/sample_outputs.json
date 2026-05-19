@@ -1,0 +1,10 @@
+{
+  "input": "warfarin, aspirin",
+  "expected": {
+    "interaction_detected": true,
+    "severity": "Major",
+    "confidence_min": 0.5,
+    "verified": true
+  },
+  "note": "Run: python run.py and test with Gradio examples"
+}
